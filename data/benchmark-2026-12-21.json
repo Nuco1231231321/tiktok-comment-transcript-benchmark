@@ -1,0 +1,290 @@
+{
+  "generatedAt": "2026-12-21T03:04:25.073Z",
+  "environment": "TikExporter production build tested against live public TikTok endpoints",
+  "videoCount": 5,
+  "results": [
+    {
+      "handle": "nasa",
+      "videoId": "7710449624397450509",
+      "url": "https://www.tiktok.com/@nasa/video/7710449624397450509",
+      "requestedLimit": 1500,
+      "testedAt": "2026-12-21T02:58:00.053Z",
+      "jsonStatus": 200,
+      "jsonMs": 102129,
+      "jsonBytes": 522661,
+      "comments": {
+        "totalReported": 3676,
+        "exportedRows": 1213,
+        "topLevelRows": 800,
+        "replyRows": 413,
+        "repliesLinkedToParent": 413,
+        "replyLinkagePct": 100,
+        "distinctAuthors": 1030,
+        "nonAsciiRows": 630,
+        "formulaTriggerCells": 14,
+        "allIdsValidStrings": true,
+        "minIdDigits": 19,
+        "maxIdDigits": 19
+      },
+      "xlsx": {
+        "status": 200,
+        "bytes": 929083,
+        "ms": 30,
+        "ooxmlCheck": {
+          "dataRows": 1213,
+          "frozenHeader": true,
+          "stringIdCells": 4052,
+          "numericIdCells": 0,
+          "scientificIdCells": 0,
+          "neutralizedFormulaCells": 14
+        }
+      },
+      "csv": {
+        "status": 200,
+        "bytes": 226640,
+        "ms": 14,
+        "hasUtf8Bom": true
+      },
+      "transcript": {
+        "status": "no_captions",
+        "ms": 2120
+      },
+      "aiBundleMd": {
+        "status": 200,
+        "ms": 35,
+        "bytes": 9845,
+        "rows": 100,
+        "estimatedTokens": 2424
+      }
+    },
+    {
+      "handle": "nasa",
+      "videoId": "7718139637323058445",
+      "url": "https://www.tiktok.com/@nasa/video/7718139637323058445",
+      "requestedLimit": 1200,
+      "testedAt": "2026-12-21T02:59:44.491Z",
+      "jsonStatus": 200,
+      "jsonMs": 57241,
+      "jsonBytes": 244046,
+      "comments": {
+        "totalReported": 1807,
+        "exportedRows": 576,
+        "topLevelRows": 369,
+        "replyRows": 207,
+        "repliesLinkedToParent": 207,
+        "replyLinkagePct": 100,
+        "distinctAuthors": 478,
+        "nonAsciiRows": 302,
+        "formulaTriggerCells": 6,
+        "allIdsValidStrings": true,
+        "minIdDigits": 18,
+        "maxIdDigits": 19
+      },
+      "xlsx": {
+        "status": 200,
+        "bytes": 437534,
+        "ms": 69,
+        "ooxmlCheck": {
+          "dataRows": 576,
+          "frozenHeader": true,
+          "stringIdCells": 1935,
+          "numericIdCells": 0,
+          "scientificIdCells": 0,
+          "neutralizedFormulaCells": 6
+        }
+      },
+      "csv": {
+        "status": 200,
+        "bytes": 103369,
+        "ms": 19,
+        "hasUtf8Bom": true
+      },
+      "transcript": {
+        "status": "ok",
+        "ms": 4454,
+        "language": "eng-US",
+        "languageCode": "en",
+        "trackCount": 1,
+        "cues": 37,
+        "words": 313,
+        "durationSec": 111
+      },
+      "aiBundleMd": {
+        "status": 200,
+        "ms": 642,
+        "bytes": 16772,
+        "rows": 100,
+        "estimatedTokens": 4134
+      }
+    },
+    {
+      "handle": "bbcnews",
+      "videoId": "7721331431292636438",
+      "url": "https://www.tiktok.com/@bbcnews/video/7721331431292636438",
+      "requestedLimit": 1200,
+      "testedAt": "2026-12-21T03:00:47.135Z",
+      "jsonStatus": 200,
+      "jsonMs": 66757,
+      "jsonBytes": 517182,
+      "comments": {
+        "totalReported": 1844,
+        "exportedRows": 1200,
+        "topLevelRows": 596,
+        "replyRows": 604,
+        "repliesLinkedToParent": 604,
+        "replyLinkagePct": 100,
+        "distinctAuthors": 994,
+        "nonAsciiRows": 624,
+        "formulaTriggerCells": 11,
+        "allIdsValidStrings": false,
+        "minIdDigits": 7,
+        "maxIdDigits": 19
+      },
+      "xlsx": {
+        "status": 200,
+        "bytes": 918560,
+        "ms": 90,
+        "ooxmlCheck": {
+          "dataRows": 1200,
+          "frozenHeader": true,
+          "stringIdCells": 4204,
+          "numericIdCells": 0,
+          "scientificIdCells": 0,
+          "neutralizedFormulaCells": 11
+        }
+      },
+      "csv": {
+        "status": 200,
+        "bytes": 224381,
+        "ms": 165,
+        "hasUtf8Bom": true
+      },
+      "transcript": {
+        "status": "ok",
+        "ms": 5430,
+        "language": "eng-US",
+        "languageCode": "en",
+        "trackCount": 1,
+        "cues": 30,
+        "words": 224,
+        "durationSec": 79
+      },
+      "aiBundleMd": {
+        "status": 200,
+        "ms": 9,
+        "bytes": 11464,
+        "rows": 100,
+        "estimatedTokens": 2824
+      }
+    },
+    {
+      "handle": "nba",
+      "videoId": "7104837938508336430",
+      "url": "https://www.tiktok.com/@nba/video/7104837938508336430",
+      "requestedLimit": 1200,
+      "testedAt": "2026-12-21T03:02:01.567Z",
+      "jsonStatus": 200,
+      "jsonMs": 70417,
+      "jsonBytes": 446204,
+      "comments": {
+        "totalReported": 1386,
+        "exportedRows": 1125,
+        "topLevelRows": 849,
+        "replyRows": 276,
+        "repliesLinkedToParent": 276,
+        "replyLinkagePct": 100,
+        "distinctAuthors": 997,
+        "nonAsciiRows": 474,
+        "formulaTriggerCells": 37,
+        "allIdsValidStrings": false,
+        "minIdDigits": 7,
+        "maxIdDigits": 19
+      },
+      "xlsx": {
+        "status": 200,
+        "bytes": 821699,
+        "ms": 91,
+        "ooxmlCheck": {
+          "dataRows": 1125,
+          "frozenHeader": true,
+          "stringIdCells": 3651,
+          "numericIdCells": 0,
+          "scientificIdCells": 0,
+          "neutralizedFormulaCells": 37
+        }
+      },
+      "csv": {
+        "status": 200,
+        "bytes": 171517,
+        "ms": 43,
+        "hasUtf8Bom": true
+      },
+      "transcript": {
+        "status": "no_captions",
+        "ms": 2115
+      },
+      "aiBundleMd": {
+        "status": 200,
+        "ms": 14,
+        "bytes": 8543,
+        "rows": 100,
+        "estimatedTokens": 2077
+      }
+    },
+    {
+      "handle": "natgeo",
+      "videoId": "7156710807215312174",
+      "url": "https://www.tiktok.com/@natgeo/video/7156710807215312174",
+      "requestedLimit": 1100,
+      "testedAt": "2026-12-21T03:03:14.863Z",
+      "jsonStatus": 200,
+      "jsonMs": 68319,
+      "jsonBytes": 373538,
+      "comments": {
+        "totalReported": 1136,
+        "exportedRows": 927,
+        "topLevelRows": 824,
+        "replyRows": 103,
+        "repliesLinkedToParent": 103,
+        "replyLinkagePct": 100,
+        "distinctAuthors": 891,
+        "nonAsciiRows": 655,
+        "formulaTriggerCells": 76,
+        "allIdsValidStrings": false,
+        "minIdDigits": 7,
+        "maxIdDigits": 19
+      },
+      "xlsx": {
+        "status": 200,
+        "bytes": 682694,
+        "ms": 23,
+        "ooxmlCheck": {
+          "dataRows": 927,
+          "frozenHeader": true,
+          "stringIdCells": 2884,
+          "numericIdCells": 0,
+          "scientificIdCells": 0,
+          "neutralizedFormulaCells": 76
+        }
+      },
+      "csv": {
+        "status": 200,
+        "bytes": 147279,
+        "ms": 14,
+        "hasUtf8Bom": true
+      },
+      "transcript": {
+        "status": "no_captions",
+        "ms": 1741
+      },
+      "aiBundleMd": {
+        "status": 200,
+        "ms": 6,
+        "bytes": 10345,
+        "rows": 100,
+        "estimatedTokens": 2227
+      }
+    }
+  ],
+  "idFormatNote": "comment_id, parent_comment_id, and video_id are 18-19 digit strings; legacy TikTok user_id values can be 7-19 digits. Across all 5 .xlsx workbooks, all 16,726 ID cells are written as explicit OOXML text strings (0 numeric, 0 scientific notation)."
+}
