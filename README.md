@@ -4,6 +4,11 @@ Reproducible field test, raw verification data, and illustrated user guides for 
 
 ![Why raw TikTok CSV breaks in Excel vs. native text-locked .xlsx](./images/01-excel-csv-vs-xlsx-comparison.png)
 
+## Published Illustrated Walkthroughs (Dev.to)
+
+- **[How to Export TikTok Comments to Excel (.xlsx), CSV, or JSON Without Login (2026 Practical Guide + 5,041-Comment Field Test)](https://dev.to/nuco_z_270906fb0e460592db/how-to-export-tiktok-comments-to-excel-xlsx-csv-or-json-without-login-2026-practical-guide--3h1h)**
+- **[How to Turn Any TikTok Video (Transcript + Top 100 Comments) Into One AI Research File in 60 Seconds](https://dev.to/nuco_z_270906fb0e460592db/how-to-turn-any-tiktok-video-transcript-top-100-comments-into-one-ai-research-file-in-60-seconds-532n)**
+
 ## Illustrated User Guides
 
 - **[How to Export TikTok Comments to Excel (.xlsx), CSV, or JSON Without Login](./guides/tiktok-comment-exporter-guide.md)** — Covers the 3 classic Excel CSV pitfalls, 4 copy-paste Excel/Google Sheets formulas, transparent badge-vs-exported-row numbers, and an honest tool comparison.
